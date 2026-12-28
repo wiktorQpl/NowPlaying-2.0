@@ -264,7 +264,7 @@ public class PlayerScreen extends Screen {
         int mid = width / 2;
         Text.centered(g, "CREDITS", mid, top + 30, Theme.color());
         Text.centered(g, "Wiktor - Creator of the mod", mid, top + 46, theme.text());
-        String mindy = "Mindy - Idea giver";
+        String mindy = "Mindy - Idea giver and also my beautiful girlfriend";
         Text.centered(g, mindy, mid, top + 60, theme.text());
         zones.add(new Zone(mid - Text.width(mindy) / 2, top + 58, Text.width(mindy), 12, () -> {
             if (++mindyClicks < 5) return;
@@ -274,10 +274,10 @@ public class PlayerScreen extends Screen {
         }));
         Text.centered(g, "Special thanks", mid, top + 82, Theme.color());
         Text.centered(g, "The Fabric team and the Sonora creators", mid, top + 96, theme.dim());
-        Text.centered(g, "And you, for playing with it", mid, top + 108, theme.dim());
-        Text.centered(g, "A note from Claude (AI, helped with code)", mid, top + 130, Theme.color());
-        Text.centered(g, "You tested, hunted a crash and kept going.", mid, top + 144, theme.dim());
-        Text.centered(g, "May your songs never buffer.", mid, top + 156, theme.dim());
+        Text.centered(g, "And you, for playing with my mod!", mid, top + 108, theme.dim());
+        Text.centered(g, "A note from me. thank you very much", mid, top + 130, Theme.color());
+        Text.centered(g, "i uploaded,youre playing", mid, top + 144, theme.dim());
+        Text.centered(g, "May your songs be the best!", mid, top + 156, theme.dim());
         button(g, "Back", mid - 40, top + 176, 80, 18, mx, my, () -> tab = 0);
     }
 
